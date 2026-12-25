@@ -12,3 +12,11 @@
 ## Public web projects
 **Status:** Public landing folder created at `Public/index.html`.
 **Next:** Add projects as they are built.
+
+## The Big Boy's Messy Punishment
+**Status:** Story concept and continuity bible started.
+
+- Main character: Liam, 18.
+- Premise: a realistic, serious story about Liam facing a strict baby-themed punishment and its effects on his home life, school life, friendships, and self-image.
+- Main story rules, character notes, episode format, and special-episode idea: see `Chat gpt privat/BIG_BOYS_MESSY_PUNISHMENT.md`.
+- **Continuity update:** In the home-alone special, the lock is intended to prevent Liam from using the toilet. His mother has not thought through the need for changes, so the arrangement leaves him in the same diaper until she returns and changes him. This is a deliberate story problem, not a sensible care plan.
