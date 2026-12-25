@@ -10,3 +10,8 @@
 - Created the root redirect, main Site homepage, Public area, and a sanitised continuity notebook.
 - Migrated the existing comic chapter guide and ZIP packaging tools from `diaperbabyboy/CGpt-Knolage`.
 - The old repository was left unchanged as a source copy.
+
+## 2026-12-25 — New story continuity
+- Added the story bible for **The Big Boy's Messy Punishment**.
+- Clarified the home-alone special: the lock is meant to prevent toilet use; Liam's mother overlooks the need for changes and plans to change him when she returns.
+- Recorded the story's characters, premise, tone, pacing, episode rules, and visual continuity notes.
