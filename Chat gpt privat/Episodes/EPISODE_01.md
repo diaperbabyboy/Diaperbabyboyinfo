@@ -1,205 +1,249 @@
-# Episode 1 — The Last Normal Morning
+# Episode 1 — A Different Kind of Trouble
 
-Liam Reed liked being noticed.
+Liam Reed was good at making excuses.
 
-At school, he walked through the corridors as if they belonged to him. His blond hair was always neat, his glasses sat perfectly straight, and his clothes looked more expensive than most of the things other students wore. He knew how to make people laugh, how to get attention, and how to make a quiet comment sound like the funniest thing in the world.
+If the kitchen was messy, he had only used one plate. If the rubbish had not been taken out, he had forgotten that it was his turn. If his mother asked why he had spent the afternoon gaming instead of doing the jobs he had promised to do, he always had an answer ready.
 
-Sometimes, he also knew exactly how to make someone feel small.
+Usually, he could make the conversation end before anyone got properly angry.
 
-That was the part he never thought about for very long.
+That Saturday, though, he had run out of easy answers.
 
-On Monday morning, Liam leaned against the lockers while his friend Nick told him about a game he had been playing over the weekend.
+He was sitting on the sofa with his controller in his hands. A game was paused on the television, and his headphones rested around his neck. Sunlight came through the living-room window. Outside, someone was mowing a lawn.
 
-“You should try it,” Nick said. “The new update makes the whole thing harder.”
+“Liam?” his mother called from the kitchen.
 
-“Harder?” Liam grinned. “You mean you got worse.”
+“One minute.”
 
-Nick rolled his eyes. “You haven't even played it.”
+“You said that twenty minutes ago.”
 
-“I don't need to. I already know I'm better.”
+“I’m just finishing something.”
 
-A couple of students nearby laughed. Liam smiled as if the reaction was proof that he had won something.
+His mother appeared in the doorway. She was holding a small pile of laundry.
 
-The first lesson passed slowly. Liam finished his work early and spent the rest of the time drawing little shapes in the corner of his notebook. When the teacher asked him to stop distracting the others, he gave an innocent shrug.
+“The clothes in your room are still on the floor. Your dishes are still upstairs. And you were supposed to help your dad in the garden.”
 
-At lunch, he was back to being the loudest person at the table. He had a joke for every subject and an answer for every challenge. Nick laughed along, but not quite as much as usual.
+Liam kept his eyes on the television. “I said I would.”
 
-“You've been a bit much lately,” Nick said when the others had gone to get drinks.
+“And you haven't.”
 
-Liam looked at him. “What does that mean?”
+“I was going to.”
 
-“Nothing. Forget it.”
+His mother looked at him for a moment. “Pause the game.”
 
-“Then why say it?”
+“I'm in the middle of it.”
 
-Nick shook his head. “Just don't start something today, okay?”
+“Liam.”
 
-Liam gave him a look. “I don't start things. People just get upset.”
+He sighed loudly and pressed the pause button. “There. Happy?”
 
-Nick didn't answer.
+“No. I want you to do what you said you would do without turning every reminder into an argument.”
 
-By the final bell, Liam had almost forgotten the conversation. He was thinking about getting home, changing into comfortable clothes, and playing games for the rest of the afternoon.
+Liam stood up, taking his headphones off. “You act like I never do anything.”
 
-Then he saw his mother waiting outside the school gates.
+“I am talking about today.”
 
-She wasn't smiling.
+“Well, I'm talking about how you always go on at me.”
 
-Liam slowed down. “What are you doing here?”
+His mother put the laundry down. “We will talk about this when your father comes inside.”
 
-“Come with me,” she said.
+Liam made a face and walked upstairs.
 
-“Why?”
+His room was not exactly tidy. A hoodie lay over his desk chair, a few empty glasses stood beside his computer, and clothes were scattered near the wardrobe. He picked up one shirt and dropped it into the laundry basket. Then he sat on his bed and checked his phone.
 
-“Not here, Liam.”
+He could hear his mother moving around downstairs.
 
-He glanced around. A few students were leaving, and he didn't want anyone wondering why his mother had come to collect him. He followed her to the car without another word.
+A few minutes later, his father came in from the garden. Liam heard the back door close, followed by a conversation in the kitchen. He turned his game back on, keeping the volume low.
 
-The drive home felt longer than usual. His mother kept both hands on the steering wheel. Liam tried asking what was going on, but she only said they would talk when they got home.
+Then his father called him.
 
-His father was already there when they arrived. He sat at the kitchen table with a glass of water in front of him. Liam's older sister was in the living room, watching something on television. She looked over when he came in, then quickly looked away.
+“Liam. Downstairs, please.”
 
-That made Liam uneasy.
+Liam stared at the screen. He considered pretending not to hear, but his father called again.
+
+He put the controller down and went downstairs.
+
+Both parents were at the kitchen table. There was an empty chair waiting for him.
+
+“What now?” Liam asked.
 
 “Sit down,” his father said.
 
-“I have things to do.”
+Liam sat, but leaned back with his arms crossed.
 
-“Sit down, please.”
+His mother began with the jobs he had promised to do. His father added that Liam had also borrowed his headphones earlier in the week and left them outside, where they had been damaged by the rain. Liam said he had not known it would rain. His father reminded him that he had been asked to bring them inside.
 
-Liam stayed standing for a moment, hoping someone would change their mind. Nobody did. He pulled out a chair and sat.
+“It was an accident,” Liam said.
 
-His mother took the seat opposite him. “We know what happened.”
+“Leaving them outside after being asked to put them away was a choice,” his father replied.
 
-Liam stared at the table. “What happened?”
+Liam looked away.
 
-“Don't do that,” his father said. “We are not going to spend the afternoon pretending we don't know.”
+The conversation moved from the headphones to the chores, then to the way Liam spoke to his mother whenever she reminded him about something. He tried to defend himself, but every explanation seemed to lead back to the same point: he had agreed to do things, and then he had not done them.
 
-Liam's face grew warm. He knew what they meant. He had hoped the school would handle it quietly, or that the whole thing would fade away before his parents heard about it.
+“I'll do it later,” he said.
 
-It hadn't.
+“You always say later,” his mother replied.
 
-His mother explained that the school had contacted them. She said they had also spoken to the people involved. Liam tried to interrupt several times, but his father asked him to let her finish.
+“Because you never give me a chance.”
 
-“You have been given chances to take responsibility,” his mother said. “You keep acting as if other people are the problem.”
+“We gave you all morning.”
 
-“They're making it sound worse than it was.”
+Liam pushed his chair back a little. “This is stupid.”
 
-“Then you can explain your side,” his father replied. “But first, you need to understand that things are changing at home.”
+His father stayed calm. “You are old enough to understand that your choices affect other people. We have talked about this many times. We have tried reminders, taking away gaming time, and giving you more responsibility. Nothing has changed for long.”
 
-Liam frowned. “What does that mean?”
+“So what?”
 
-His parents had discussed a punishment. It was strict, unusual, and deliberately designed to take away the confident image Liam worked so hard to protect. For a set period, he would have to wear a diaper and use a milk bottle. Those were the rules. There would be no pretending it was a joke, and no quietly ignoring the arrangement when he disliked it.
+“So we have decided on a stricter punishment.”
 
-Liam stared at them.
+Liam looked between them. “What kind of punishment?”
 
-“You're joking.”
+His mother took a breath before answering.
 
-Neither parent laughed.
+“For a period of time, you will have to wear a diaper.”
 
-“No,” his mother said. “We are serious.”
+For a second, Liam thought he had misunderstood.
 
-“I'm eighteen!”
+“What?”
 
-“We know how old you are,” his father said. “This is a consequence, not a game.”
+“You heard me,” his father said.
 
-Liam pushed his chair back. “You can't actually do this.”
+Liam gave a short, disbelieving laugh. “That's not funny.”
 
-“We can set rules in this house,” his mother answered. “And you can tell us how you feel about them. But shouting won't change the decision.”
+“We aren't joking,” his mother said.
 
-His sister appeared in the doorway. She had clearly heard enough to understand.
+He looked at their faces. Neither of them was smiling.
 
-“Wait,” she said. “You're really doing that?”
+“I'm eighteen,” he said.
 
-“Go back to the living room,” their father told her.
+“We know,” his father replied. “We also know that you have been ignoring the responsibilities you have at home. We want you to understand that this is serious.”
 
-She gave Liam a quick look. For once, she didn't make a joke.
+Liam stood up. “No. Absolutely not.”
 
-Liam stood with his hands clenched. His first feeling was anger. The second was embarrassment. Under both was a small, uncomfortable fear that he didn't want anyone to see.
+“Sit down so we can finish talking.”
 
-His father asked him to sit again. Liam refused.
+“I'm not wearing a diaper.”
 
-The argument continued, and Liam raised his voice. He called the punishment ridiculous and accused his parents of trying to humiliate him. His father told him to lower his voice. When Liam kept going, his parents carried out the first physical consequence they had warned him about: a brief, non-graphic spanking. It was over quickly. There was no cheering or laughter afterwards. Liam stood still, shocked and furious, while his mother told him that the argument was finished for now.
+His mother explained that the decision had been made and that they would discuss how the arrangement would work. Liam barely listened. He was focused on the word itself, and on the thought of his parents deciding something so embarrassing for him.
 
-He went upstairs without answering.
+“You can't just decide that!” he said.
 
-In his bedroom, he shut the door and stood in the middle of the room. His usual clothes were laid out on the chair. His game console waited beneath the television. Everything looked exactly as it had that morning, which somehow made the situation feel even more unreal.
+His father told him to lower his voice. Liam did not. He argued that the punishment was ridiculous, that they were treating him like a little kid, and that nobody would take them seriously if they told anyone.
 
-A knock came at the door.
+His sister appeared at the kitchen doorway. She had been upstairs and had heard the raised voices.
 
-“Liam?” his mother called.
+“What's going on?” she asked.
 
-“Go away.”
+“Nothing,” Liam snapped.
 
-“I brought the things you need.”
+Their mother told her to give them a moment. His sister stayed just long enough to notice Liam's expression, then went back upstairs.
 
-He didn't move.
+Liam paced between the table and the counter. His parents did not change their minds. They told him the punishment would be handled as a household rule, with practical arrangements discussed calmly. They also made clear that he could speak up about discomfort or problems rather than hiding them.
 
-After a moment, she opened the door just enough to leave a bag inside. She told him the first change would be handled with help and clear instructions, and that they would talk about practical arrangements before he went anywhere. She did not make fun of him. That almost made it worse. Liam wanted someone to admit that the whole thing was absurd.
+That did not make him feel better.
 
-His mother left, closing the door gently.
+Eventually, his father asked him to go upstairs and take some time to calm down. Liam left without answering.
 
-Liam looked at the bag.
+In his bedroom, he shut the door harder than he meant to. He stood beside his desk, breathing through his nose. His game was still paused on the screen. The character waited in the middle of a bright, colourful world, completely unaware that anything had changed.
 
-He hated that it was there. He hated that his parents had planned this. Most of all, he hated that he had no idea how he was supposed to face anyone tomorrow.
+Liam picked up his controller, then put it down again.
 
-A little later, his father came upstairs with a bottle. It was an ordinary-looking milk bottle, clean and ready to use.
+He could not concentrate.
 
-Liam stared at it as if it might disappear.
+A little later, there was a knock.
 
-“You expect me to drink from that?”
+“Can I come in?” his mother asked.
 
-“That's one of the rules,” his father said. “You don't have to like it. But we are going to be clear about what is expected.”
+“No.”
 
-Liam took it only because his father would not leave it on the floor. He placed it on his desk and turned away.
+“I'll leave the things outside, then. We can talk about the practical details when you're ready.”
 
-When the door closed again, he sat on the edge of his bed. He could hear his sister laughing at something on television downstairs. The sound travelled up the stairs, cheerful and normal.
+Liam heard a soft rustle in the hallway. He waited until her footsteps moved away before opening the door.
 
-He looked at his phone. There was a message from Nick.
+A bag sat outside.
 
-**Nick:** You okay? You disappeared after school.
+He picked it up and brought it into his room. Inside were plain, thick diapers. They looked more like medical supplies than anything he had imagined. There was no bright pattern or cartoon design. He could see a narrow indicator strip running along the front of one.
 
-Liam typed, *I'm fine.*
+He put the bag on the floor and stepped away from it.
 
-He deleted it.
+The whole thing felt unreal. Only that morning, he had been thinking about a new game and whether Nick would be online later. Now he was standing in his bedroom, staring at something he had never expected to see there.
 
-He typed, *My parents are being insane.*
+His phone buzzed.
 
-He deleted that too.
+It was Nick.
 
-Finally, he put the phone face down.
+**Nick:** You playing later?
 
-The afternoon passed slowly. Liam didn't play his games. He didn't watch television. He barely moved from his room. The bag remained where his mother had left it, and the bottle sat on his desk like a reminder.
+Liam looked at the message. He nearly replied, but what could he say? He did not want to explain the argument. He definitely did not want to explain the punishment.
 
-At dinner, his sister tried to act normal. She asked whether he wanted more food, then seemed to remember what was happening and stopped herself from saying anything else. Their father told everyone to eat. Their mother asked Liam how he was feeling.
+**Liam:** Maybe. Busy right now.
 
-“Fantastic,” he said flatly.
+He put the phone down.
 
-Nobody believed him.
+A few minutes passed. He heard his sister moving around in the room next door. Then her door opened.
 
-Later, Liam returned to his room. He changed into loose clothes, choosing a large hoodie and comfortable trousers. He wanted nothing tight or noticeable. He stood in front of the mirror and studied his reflection.
+“Liam?”
 
-He still looked like himself.
+“What?”
 
-That was the strangest part. Same blond hair. Same glasses. Same face that people at school recognised. But he knew that tomorrow would not be the same.
+“Are you coming down?”
 
-His phone buzzed again.
+“No.”
 
-**Nick:** Seriously. Just tell me if something happened.
+There was a pause. “Mum said dinner's nearly ready.”
 
-Liam picked it up. His thumbs hovered over the keyboard.
+“Okay.”
 
-He wanted to tell Nick everything. He also imagined the look on Nick's face, the questions, and the possibility that the story might spread around school.
+His sister lingered in the hallway. “Are you actually in trouble?”
 
-He locked the phone without replying.
+“Just go away.”
 
-Downstairs, his parents were talking quietly. He couldn't make out the words. A moment later, his mother called goodnight.
+“Fine.”
 
-Liam didn't answer.
+Her footsteps faded.
 
-He lay back and stared at the ceiling. He told himself that the punishment would be over soon, that he would find a way around the rules, and that nobody outside the house would ever know.
+Liam sat at his desk. He turned the diaper packet around, then put it back exactly where it had been. He did not want to look at it, but he also could not stop thinking about it.
 
-But tomorrow he would have to get up, get dressed, and face the first full day of it.
+Downstairs, the television started. His father was speaking to his mother in a low voice. The house was carrying on as if it were an ordinary Saturday.
 
-For the first time in a long while, Liam had no idea what to say when people looked at him.
+That annoyed Liam more than he expected.
 
-And he was beginning to understand that this was only the beginning.
+At dinner, nobody made a joke about the punishment. His sister asked about a programme she had watched, and his father answered. His mother passed Liam the vegetables. The conversation was normal, but Liam felt as if he were sitting slightly outside it.
+
+When his mother asked whether he wanted to discuss the arrangements, he shook his head.
+
+“Not now.”
+
+“All right,” she said. “But we do need to talk before bedtime.”
+
+Liam pushed a piece of food around his plate. He wanted to argue again, but he was tired of hearing his own voice. He finished eating and carried his plate to the kitchen.
+
+His mother noticed.
+
+“Thank you,” she said.
+
+He shrugged and went upstairs.
+
+Later, he changed into his usual comfortable clothes and sat on the edge of his bed. The bag was still on the floor. He moved it beside the wardrobe, where it was less likely to catch his eye.
+
+He tried to play his game. This time, he managed a few minutes before pausing again.
+
+His phone buzzed once more.
+
+**Nick:** You sure you're okay?
+
+Liam typed, *Yeah.*
+
+He stared at it, then sent it before he could change his mind.
+
+The room grew quiet. From downstairs came the faint sound of his parents putting things away. Liam looked at the bag beside the wardrobe.
+
+He still thought the punishment was unfair. He still felt angry with his parents. And he had no idea how he was going to get used to the idea of wearing a diaper.
+
+But the argument had not changed their decision.
+
+Tomorrow, they would have to talk about what happened next.
+
+For tonight, Liam was left with the strange feeling that his ordinary life had not disappeared all at once. It was still there around him — his game, his phone, his clothes, the familiar sounds of home.
+
+There was just one new thing in his room that he could not pretend not to see.
